@@ -1,0 +1,23 @@
+{
+  "name": "dc20-companion",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "^6.0.6",
+    "@sveltejs/kit": "^3.4.1",
+    "@types/bun": "latest",
+    "svelte": "^5.59.2",
+    "vite": "^8.4.0"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "uuid": "^14.0.3"
+  }
+}
